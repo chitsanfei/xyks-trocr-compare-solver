@@ -10,7 +10,6 @@
     <a href="https://github.com/chitsanfei/xyks-dl-solver/issues"><img src="https://img.shields.io/github/issues/chitsanfei/xyks-dl-solver"></a>
     <a href="https://github.com/chitsanfei/xyks-dl-solver/forks"><img src="https://img.shields.io/github/forks/chitsanfei/xyks-dl-solver"></a>
     <a href="https://github.com/chitsanfei/xyks-dl-solver"><img src="https://img.shields.io/github/stars/chitsanfei/xyks-dl-solver"></a>
-    <a href="https://github.com/chitsanfei/xyks-dl-solver/blob/main/LICENSE"><img src="https://img.shields.io/github/license/chitsanfei/xyks-dl-solver"></a>
     <a href="https://github.com/chitsanfei/xyks-dl-solver"><img src="https://img.shields.io/github/commit-activity/t/chitsanfei/xyks-dl-solver"></a>
 </p>
 
@@ -76,16 +75,4 @@ python main.py
 
 ## 开源许可
 
-本项目使用 GPL3 开源。
-```
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
-You should have received a copy of the GNU General Public License
-along with this program. If not, see <https://www.gnu.org/licenses/>.
-```
+本版本仅对版权人自行创作、且在[许可适用范围](LICENSING.md)中列出的内容采用 [MITNC-1.0](LICENSE)。第三方内容以及此前已授予的权利不受此变更影响。
